@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --font-scale: 1;
+}
+
+body {
+  font-size: calc(16px * var(--font-scale));
+  @apply bg-surface text-white antialiased transition-all duration-300 ease-out;
+}
+
+body.high-contrast {
+  --tw-shadow-color: rgba(79, 183, 255, 0.4);
+  @apply contrast-125;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
